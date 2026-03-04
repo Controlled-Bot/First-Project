@@ -1,0 +1,26 @@
+[
+  {
+    "img": "./assets/img/Lebenslauf_bild.jpeg",
+    "name": "Burak Özkan",
+    "time": "Aktuell",
+    "text": "Hey das bin ich"
+  },
+  {
+    "img": "./assets/img/bild01.jpeg",
+    "name": "Winterberg",
+    "time": "Vor 2 Wochen",
+    "text": "Das erste mal im Winterberg - Sauerland"
+  },
+  {
+    "img": "./assets/img/bild02.jpeg",
+    "name": "Miami",
+    "time": "Vor 3 Monaten",
+    "text": "Da war ich das erste mal in Miami"
+  },
+  {
+    "img": "./assets/img/bild03.jpeg",
+    "name": "Joggen",
+    "time": "Vor 6 Monaten",
+    "text": "Da war ich auf locker mal Joggen irgendwann"
+  }
+]
